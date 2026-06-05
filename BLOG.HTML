@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mi Blog - Artículo con Video</title>
+    <style>
+        /* Estilos básicos para que el blog se vea bien */
+        body {
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f4f9;
+            color: #333;
+        }
+        header {
+            background: #2c3e50;
+            color: #ffffff;
+            padding: 1.5rem 0;
+            text-align: center;
+        }
+        main {
+            max-width: 800px;
+            margin: 30px auto;
+            padding: 20px;
+            background: #ffffff;
+            border-radius: 8px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+        }
+        .fecha {
+            color: #7f8c8d;
+            font-size: 0.9em;
+            margin-bottom: 20px;
+        }
+        .video-container {
+            text-align: center;
+            margin: 30px 0;
+        }
+        /* Hace que el video sea responsivo */
+        video {
+            max-width: 100%;
+            height: auto;
+            border-radius: 8px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+        }
+        footer {
+            text-align: center;
+            padding: 15px;
+            background: #2c3e50;
+            color: #ffffff;
+            margin-top: 40px;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h2>Mi Blog Personal</h2>
+    </header>
+
+    <main>
+        <article>
+            <h1>Cómo integrar un video en tu web</h1>
+            <p class="fecha">Publicado el 5 de junio de 2026 por Tu Nombre</p>
+            
+            <p>¡Hola a todos! En el artículo de hoy, les muestro un ejemplo rápido de cómo se ve un video cargado directamente en una entrada de blog utilizando HTML5.</p>
+
+            <div class="video-container">
+                <video width="720" height="405" controls preload="metadata">
+                    <source src="tu-video.mp4" type="video/mp4">
+                    Tu navegador no soporta la reproducción de este video.
+                </video>
+            </div>
+
+            <p>La etiqueta <code>&lt;video&gt;</code> es excelente porque no requiere de plugins externos (como ocurría antes con Flash). Solo necesitas asegurarte de tener el archivo en formato <strong>.mp4</strong>, <strong>.webm</strong> o <strong>.ogg</strong> en la misma carpeta que tu archivo HTML.</p>
+        </article>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Mi Blog. Todos los derechos reservados.</p>
+    </footer>
+
+</body>
+</html>
